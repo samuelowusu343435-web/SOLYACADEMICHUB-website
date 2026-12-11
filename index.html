@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#10152f">
+<title>SOLY ACADEMIC HUB | Learn Anywhere</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--navy:#10152f;--blue:#263b9b;--violet:#7046c8;--red:#a92345;--ink:#20243a;--muted:#747991;--paper:#f5f6fc;--white:#fff;--line:#e8e9f1;--green:#16866b;--shadow:0 18px 50px rgba(22,27,63,.10)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.hidden{display:none!important}.container{width:min(1160px,92%);margin:auto}.topbar{height:76px;background:var(--navy);color:white;display:flex;align-items:center;position:sticky;top:0;z-index:20;box-shadow:0 6px 25px #10152f22}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font:800 18px Manrope}.brand-mark{width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,#6b51d5,#a92345);display:grid;place-items:center;font-size:18px}.navlinks{display:flex;gap:26px;align-items:center}.navlinks a{color:#dfe2f5;text-decoration:none;font-size:14px}.navlinks a:hover{color:white}.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:9px;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(120deg,var(--blue),var(--violet));color:white;box-shadow:0 8px 20px #483eaa30}.outline{border:1px solid #ffffff55;color:white;background:transparent}.soft{background:#efedff;color:var(--violet)}.danger{background:#fff0f2;color:var(--red)}.small{padding:8px 12px;font-size:13px}.hero{background:radial-gradient(circle at 80% 10%,#7046c855,transparent 30%),linear-gradient(125deg,#10152f 0%,#1b2860 55%,#3d267a 100%);color:white;padding:82px 0 90px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px}.eyebrow{color:#c6b8ff;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}.hero h1{font:800 clamp(38px,5vw,62px)/1.08 Manrope;margin:18px 0}.hero h1 span{color:#d5c8ff}.hero p{color:#d9def6;line-height:1.8;max-width:570px}.hero-actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.hero-visual{position:relative}.hero-visual img{width:100%;height:410px;object-fit:cover;border-radius:28px;border:7px solid #ffffff20;box-shadow:0 25px 70px #0005}.float-card{position:absolute;bottom:22px;left:-24px;background:white;color:var(--ink);padding:15px 19px;border-radius:16px;box-shadow:var(--shadow);font-size:13px}.float-card strong{display:block;font-size:18px;color:var(--blue)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-28px;position:relative}.stat{background:white;border-radius:16px;padding:20px;box-shadow:var(--shadow);text-align:center}.stat strong{display:block;font:800 24px Manrope;color:var(--blue)}.stat span{font-size:12px;color:var(--muted)}section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head .eyebrow{color:var(--violet)}h2{font:800 clamp(28px,3.5vw,40px) Manrope;margin:12px 0;color:var(--navy)}.section-head p{color:var(--muted);line-height:1.7}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.feature{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 10px 30px #18204a08}.feature img{width:100%;height:205px;object-fit:cover}.feature-body{padding:23px}.feature-icon{width:43px;height:43px;border-radius:13px;background:#efedff;color:var(--violet);display:grid;place-items:center;font-size:18px}.feature h3{font:800 19px Manrope;margin:16px 0 8px}.feature p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}.portal-strip{background:linear-gradient(120deg,#151b3c,#27215c);color:white}.portal-strip h2{color:white}.portal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.portal-card{padding:25px;border:1px solid #ffffff25;background:#ffffff0d;border-radius:18px}.portal-card i{font-size:24px;color:#c7b9ff}.portal-card h3{font:700 19px Manrope}.portal-card p{color:#c8cbe0;font-size:14px;line-height:1.65}.portal-card button{margin-top:8px}.footer{background:#0c1025;color:#b8bdd6;padding:35px 0}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footer a{color:#d5caff}.auth-wrap{min-height:calc(100vh - 76px);display:grid;place-items:center;padding:45px 16px;background:radial-gradient(circle at top right,#e6e0ff,transparent 35%),var(--paper)}.auth-card{width:min(480px,100%);background:white;border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:var(--shadow)}.auth-card h2{font-size:27px;margin:10px 0}.auth-card>p{color:var(--muted);font-size:14px;line-height:1.6}.backlink{color:var(--violet);font-size:13px;text-decoration:none;font-weight:700}.field{margin:15px 0}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;border:1px solid #dfe1ec;border-radius:11px;padding:12px 13px;outline:none;background:#fff;color:var(--ink)}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--violet);box-shadow:0 0 0 3px #7046c81a}.field textarea{min-height:95px;resize:vertical}.full{width:100%}.hint{font-size:12px;color:var(--muted)}.message{padding:11px 13px;border-radius:10px;background:#edf8f4;color:#126b55;font-size:13px;margin:12px 0}.error{background:#fff0f2;color:#a92345}.dashboard{min-height:calc(100vh - 76px);display:grid;grid-template-columns:250px 1fr}.sidebar{background:#151a39;color:#d8dbef;padding:25px 17px}.user-chip{padding:14px;background:#ffffff10;border-radius:14px;margin-bottom:25px}.user-chip strong{display:block;color:white}.user-chip small{color:#b8bdd6}.side-label{font-size:10px;letter-spacing:1.6px;color:#888eaf;margin:20px 10px 9px}.side-btn{display:flex;width:100%;gap:12px;align-items:center;border:0;background:transparent;color:#cdd0e5;padding:12px;border-radius:10px;text-align:left;margin:3px 0}.side-btn.active,.side-btn:hover{background:#ffffff17;color:white}.side-btn i{width:18px}.dash-main{padding:32px;min-width:0}.dash-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:25px}.dash-top h1{font:800 27px Manrope;color:var(--navy);margin:0}.dash-top p{color:var(--muted);margin:6px 0 0;font-size:13px}.dash-actions{display:flex;gap:9px}.dash-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:25px}.metric{background:white;border:1px solid var(--line);border-radius:16px;padding:18px}.metric i{color:var(--violet);font-size:18px}.metric strong{display:block;font:800 25px Manrope;margin:12px 0 2px}.metric span{font-size:12px;color:var(--muted)}.panel{background:white;border:1px solid var(--line);border-radius:17px;padding:22px;margin-bottom:20px}.panel h3{font:800 17px Manrope;margin:0 0 15px}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.grid-two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.6px}.badge{padding:5px 9px;border-radius:20px;background:#efedff;color:var(--violet);font-size:11px;font-weight:700}.empty{padding:28px;text-align:center;color:var(--muted);font-size:13px}.empty i{font-size:26px;color:#b6addc;display:block;margin-bottom:10px}.item-list{display:grid;gap:10px}.list-item{padding:13px;border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:12px}.list-item strong{display:block;font-size:13px}.list-item small{color:var(--muted)}.modal-bg{position:fixed;inset:0;background:#080b1dcc;display:grid;place-items:center;padding:18px;z-index:50}.modal{background:white;width:min(620px,100%);max-height:90vh;overflow:auto;border-radius:20px;padding:25px;box-shadow:0 25px 80px #0005}.modal-head{display:flex;justify-content:space-between;align-items:center}.modal-head h3{font:800 20px Manrope;margin:0}.close{border:0;background:#f1f1f7;width:34px;height:34px;border-radius:50%}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.form-grid .wide{grid-column:1/-1}.notice{background:#fff8e8;border:1px solid #f2e3b8;color:#755c1b;padding:13px 15px;border-radius:12px;font-size:12px;line-height:1.6;margin:16px 0}.question{padding:14px;border:1px solid var(--line);border-radius:12px;margin:12px 0}.question label{display:block;margin:7px 0;font-size:13px}.timer{font:800 20px Manrope;color:var(--red)}.toast{position:fixed;bottom:22px;right:22px;background:#151a39;color:white;padding:13px 18px;border-radius:12px;box-shadow:var(--shadow);z-index:80;font-size:13px}.mobile-menu{display:none}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-visual{max-width:600px}.feature-grid,.portal-grid{grid-template-columns:1fr 1fr}.dashboard{grid-template-columns:1fr}.sidebar{display:flex;overflow:auto;gap:5px;padding:10px}.user-chip,.side-label{display:none}.side-btn{white-space:nowrap;width:auto}.dash-cards{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.navlinks{display:none}.mobile-menu{display:inline-flex}.hero{padding:58px 0}.hero-visual img{height:280px}.float-card{left:8px}.stats{grid-template-columns:1fr}.feature-grid,.portal-grid,.grid-two{grid-template-columns:1fr}.dash-main{padding:20px 14px}.dash-cards{gap:9px}.metric{padding:13px}.metric strong{font-size:21px}.form-grid{grid-template-columns:1fr}.form-grid .wide{grid-column:auto}.auth-card{padding:24px}.footer-inner{display:block}.footer-inner>*{margin:9px 0}}
+
+.class-card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:10px;padding:22px;border:1px solid var(--line);border-radius:16px;background:#fff;cursor:pointer;min-height:175px;transition:.2s;width:100%;color:var(--ink)}.class-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #17255418;border-color:var(--violet)}.class-card strong{font-size:19px}.class-card small{color:var(--muted)}.class-card>span:last-child{color:var(--blue);font-weight:700}.class-card-icon{width:42px;height:42px;border-radius:12px;background:#eeeaff;color:var(--violet);display:grid;place-items:center}.class-room-head{border-top:4px solid var(--violet)}.class-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.btn.danger{background:#fff0f1;color:#a3162b;border:1px solid #ffd1d8}.btn.danger:hover{background:#ffe1e5}
+</style></head>
+<body>
+<header class="topbar"><div class="container nav"><a class="brand" href="#home" onclick="showHome()"><span class="brand-mark"><i class="fa-solid fa-graduation-cap"></i></span>SOLY ACADEMIC HUB</a><nav class="navlinks"><a href="#home" onclick="showHome()">Home</a><a href="#why" onclick="showHome()">Why Learn Online</a><a href="#portals" onclick="showHome()">Portals</a><a href="#contact" onclick="showHome()">Contact</a></nav><button class="btn outline" onclick="showLogin()"><i class="fa-solid fa-right-to-bracket"></i> Portal Login</button></div></header>
+<main id="homeView">
+<section class="hero" id="home"><div class="container hero-grid"><div><div class="eyebrow"><i class="fa-solid fa-book-open"></i> Your learning. Your pace. Your future.</div><h1>Learn without<br><span>boundaries.</span></h1><p>SOLY ACADEMIC HUB connects students and tutors through flexible online learning. Access learning materials, practise with tests, submit your work and keep building your knowledge wherever you are.</p><div class="hero-actions"><button class="btn primary" onclick="showLogin()">Access your portal <i class="fa-solid fa-arrow-right"></i></button><a class="btn outline" href="#why">Explore the hub</a></div></div><div class="hero-visual"><img src="assets/learning-1.jpg" alt="Students learning together"><div class="float-card"><strong><i class="fa-solid fa-laptop"></i> Learn anywhere</strong>Study using a phone, tablet or computer.</div></div></div></section>
+<div class="container stats"><div class="stat"><strong><i class="fa-solid fa-clock"></i></strong><span>Flexible learning time</span></div><div class="stat"><strong><i class="fa-solid fa-book-open-reader"></i></strong><span>Resources for revision</span></div><div class="stat"><strong><i class="fa-solid fa-users"></i></strong><span>Connected learning community</span></div></div>
+<section id="why"><div class="container"><div class="section-head"><div class="eyebrow">A better way to learn</div><h2>Learning that fits your life</h2><p>Digital learning gives students more ways to engage with lessons, practise important skills and take responsibility for their progress.</p></div><div class="feature-grid"><article class="feature"><img src="assets/learning-1.jpg" alt="Students reading together"><div class="feature-body"><span class="feature-icon"><i class="fa-solid fa-people-group"></i></span><h3>Learn collaboratively</h3><p>Connect with classmates and tutors, work through challenging topics and grow through shared learning experiences.</p></div></article><article class="feature"><img src="assets/learning-2.jpg" alt="Learners in a classroom"><div class="feature-body"><span class="feature-icon"><i class="fa-solid fa-house-laptop"></i></span><h3>Study from anywhere</h3><p>Use a phone, laptop or desktop to access your learning space without being limited to one physical classroom.</p></div></article><article class="feature"><img src="assets/learning-3.jpg" alt="Student studying at a laptop"><div class="feature-body"><span class="feature-icon"><i class="fa-solid fa-chart-line"></i></span><h3>Build independent study habits</h3><p>Revisit learning materials, practise with questions and monitor your progress as you work towards your goals.</p></div></article></div></div></section>
+<section class="portal-strip" id="portals"><div class="container"><div class="section-head"><div class="eyebrow">One learning hub</div><h2>Spaces for every role</h2><p>Sign in with the registration ID provided to you. Your access depends on your assigned role.</p></div><div class="portal-grid"><div class="portal-card"><i class="fa-solid fa-user-graduate"></i><h3>Student Portal</h3><p>Access class groups, tests, past questions, learning resources and tutor feedback.</p><button class="btn primary small" onclick="showLogin()">Student login</button></div><div class="portal-card"><i class="fa-solid fa-chalkboard-user"></i><h3>Teacher Portal</h3><p>Organise classes, register students, share learning materials and assess submissions.</p><button class="btn primary small" onclick="showLogin()">Teacher login</button></div><div class="portal-card"><i class="fa-solid fa-user-shield"></i><h3>Administrator Portal</h3><p>Manage teacher access, oversee student registrations and coordinate the learning hub.</p><button class="btn primary small" onclick="showLogin()">Administrator login</button></div></div></div></section>
+<section id="contact"><div class="container"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>We welcome your feedback</h2><p>Have a question or suggestion about SOLY ACADEMIC HUB? Send a message to the hub administrator.</p><a class="btn primary" href="mailto:samuelowusu343435@gmail.com?subject=SOLY%20ACADEMIC%20HUB%20Feedback"><i class="fa-solid fa-envelope"></i> Email the administrator</a><p class="hint">Email: <a href="mailto:samuelowusu343435@gmail.com">samuelowusu343435@gmail.com</a></p></div></div></section>
+</main>
+<div id="loginView" class="auth-wrap hidden"><div class="auth-card"><a class="backlink" href="#" onclick="showHome();return false"><i class="fa-solid fa-arrow-left"></i> Back to home</a><div class="feature-icon" style="margin-top:22px"><i class="fa-solid fa-lock"></i></div><h2>Access your portal</h2><p>Enter the unique registration ID given to you by the administrator or teacher.</p><div class="field"><label for="loginId">Registration ID</label><input id="loginId" placeholder="Enter your registration ID" autocomplete="username"></div><button class="btn primary full" onclick="routeLogin()">Continue <i class="fa-solid fa-arrow-right"></i></button><div id="loginMessage"></div></div></div>
+<div id="adminAuthView" class="auth-wrap hidden"><div class="auth-card"><a class="backlink" href="#" onclick="showLogin();return false"><i class="fa-solid fa-arrow-left"></i> Back</a><h2 id="adminAuthTitle">Administrator account</h2><p id="adminAuthDesc">Create your administrator account using your email and a password.</p><div class="field"><label>Email address</label><input id="adminEmail" type="email" placeholder="name@example.com"></div><div class="field"><label>Password</label><input id="adminPassword" type="password" placeholder="At least 8 characters"></div><button class="btn primary full" id="adminAuthButton" onclick="adminAuth()">Create account</button><div id="adminAuthMessage"></div><p class="hint">This browser-only build stores account information on this device. It is not secure for public production use.</p></div></div>
+<div id="dashboardView" class="dashboard hidden"><aside class="sidebar"><div class="user-chip"><strong id="sideName">SOLY ACADEMIC HUB</strong><small id="sideRole">Portal</small></div><div class="side-label">WORKSPACE</div><button class="side-btn active" data-page="overview" onclick="navigate('overview',this)"><i class="fa-solid fa-gauge"></i> Overview</button><button class="side-btn" data-page="people" onclick="navigate('people',this)"><i class="fa-solid fa-users"></i> People</button><button class="side-btn" data-page="classes" onclick="navigate('classes',this)"><i class="fa-solid fa-layer-group"></i> Classes & Groups</button><button class="side-btn" data-page="resources" onclick="navigate('resources',this)"><i class="fa-solid fa-folder-open"></i> Learning Resources</button><button class="side-btn" data-page="assignments" onclick="navigate('assignments',this)"><i class="fa-solid fa-clipboard-list"></i> Assignments</button><button class="side-btn" data-page="tests" onclick="navigate('tests',this)"><i class="fa-solid fa-file-circle-check"></i> Tests & Results</button><button class="side-btn" data-page="submissions" onclick="navigate('submissions',this)"><i class="fa-solid fa-cloud-arrow-up"></i> Submissions</button><button class="side-btn" data-page="live" onclick="navigate('live',this)"><i class="fa-solid fa-video"></i> Live Classes</button><div class="side-label">ACCOUNT</div><button class="side-btn" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> Sign out</button></aside><div class="dash-main"><div class="dash-top"><div><h1 id="dashTitle">Overview</h1><p id="dashSubtitle">Welcome to your learning workspace.</p></div><div class="dash-actions"><button class="btn soft small" onclick="navigate('classes')"><i class="fa-solid fa-layer-group"></i> My classes</button></div></div><div id="dashContent"></div></div></div>
+<div id="modalRoot"></div><div id="toast" class="toast hidden"></div>
+<footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark"><i class="fa-solid fa-graduation-cap"></i></span>SOLY ACADEMIC HUB</a><span>© <span id="year"></span> SOLY ACADEMIC HUB. All rights reserved.</span><a href="mailto:samuelowusu343435@gmail.com">Contact administrator</a></div></footer>
+<script>
+const DBKEY = 'solyHubDataV1';
+let db = loadDB(), session = null, currentPage = 'overview', activeTest = null, testInterval = null;
+let currentClassCode = null;
+
+function loadDB() {
+  try {
+    let data = JSON.parse(localStorage.getItem(DBKEY)) || {};
+    return {
+      students: [], teachers: [], classes: [], resources: [],
+      assignments: [], tests: [], submissions: [], live: [], results: [], admin: null,
+      ...data
+    };
+  } catch (e) {
+    return {
+      students: [], teachers: [], classes: [], resources: [],
+      assignments: [], tests: [], submissions: [], live: [], results: [], admin: null
+    };
+  }
+}
+
+function save() {
+  try {
+    localStorage.setItem(DBKEY, JSON.stringify(db));
+  } catch (e) {
+    toast('Browser storage limit reached. Try uploading a smaller file.');
+  }
+}
+
+function esc(s = '') {
+  return String(s).replace(/[&<>"']/g, c => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[c]));
+}
+
+function id4() {
+  return String(Math.floor(1000 + Math.random() * 9000));
+}
+
+function makeId(s) {
+  return (s.trim().split(/\s+/)[0].replace(/[^a-z]/gi, '') || 'USER').toUpperCase() + id4();
+}
+
+function showOnly(id) {
+  ['homeView', 'loginView', 'adminAuthView', 'dashboardView'].forEach(x => {
+    document.getElementById(x).classList.toggle('hidden', x !== id);
+  });
+  window.scrollTo(0, 0);
+}
+
+function showHome() {
+  showOnly('homeView');
+}
+
+function showLogin() {
+  showOnly('loginView');
+  document.getElementById('loginMessage').innerHTML = '';
+  document.getElementById('loginId').value = '';
+}
+
+function routeLogin() {
+  let id = document.getElementById('loginId').value.trim();
+  let msg = document.getElementById('loginMessage');
+  if (!id) {
+    msg.innerHTML = '<div class="message error">Enter your registration ID to continue.</div>';
+    return;
+  }
+  const adminMasterId = String.fromCharCode(83, 79, 76, 89, 50, 48, 50, 50); // SOLY2022
+  if (id.toUpperCase() === adminMasterId) {
+    document.getElementById('adminAuthTitle').textContent = db.admin ? 'Administrator sign in' : 'Create administrator account';
+    document.getElementById('adminAuthDesc').textContent = db.admin
+      ? 'Sign in with your administrator email and password.'
+      : 'Create your administrator account using your email and a password.';
+    document.getElementById('adminAuthButton').textContent = db.admin ? 'Sign in' : 'Create account';
+    document.getElementById('adminAuthMessage').innerHTML = '';
+    showOnly('adminAuthView');
+    return;
+  }
+  let person = db.students.find(x => x.id.toLowerCase() === id.toLowerCase()) ||
+               db.teachers.find(x => x.id.toLowerCase() === id.toLowerCase());
+  if (!person) {
+    msg.innerHTML = '<div class="message error">That registration ID was not found. Check the ID or contact your administrator.</div>';
+    return;
+  }
+  session = { role: person.role, name: person.name, id: person.id };
+  openDashboard();
+}
+
+function adminAuth() {
+  let email = document.getElementById('adminEmail').value.trim().toLowerCase();
+  let password = document.getElementById('adminPassword').value;
+  let msg = document.getElementById('adminAuthMessage');
+  if (!/^\S+@\S+\.\S+$/.test(email) || password.length < 8) {
+    msg.innerHTML = '<div class="message error">Enter a valid email and a password of at least 8 characters.</div>';
+    return;
+  }
+  if (!db.admin) {
+    db.admin = { email, password };
+    save();
+    toast('Administrator account created.');
+  } else if (db.admin.email !== email || db.admin.password !== password) {
+    msg.innerHTML = '<div class="message error">Email or password is incorrect.</div>';
+    return;
+  }
+  session = { role: 'admin', name: 'Administrator', id: String.fromCharCode(83, 79, 76, 89, 50, 48, 50, 50) };
+  openDashboard();
+}
+
+function openDashboard() {
+  showOnly('dashboardView');
+  document.getElementById('sideName').textContent = session.name;
+  document.getElementById('sideRole').textContent = session.role.toUpperCase();
+  currentClassCode = null;
+  if (session.role === 'admin') {
+    navigate('overview');
+  } else {
+    navigate('classes');
+    let first = myClasses()[0];
+    if (first) openClass(first.code);
+  }
+}
+
+function logout() {
+  clearInterval(testInterval);
+  activeTest = null;
+  session = null;
+  currentClassCode = null;
+  showHome();
+  toast('You have signed out.');
+}
+
+function memberOfClass(cl) {
+  return !!cl && (session.role === 'admin' || cl.owner === session.id || (cl.students || []).includes(session.id));
+}
+
+function myClasses() {
+  return db.classes.filter(x =>
+    session.role === 'admin' ||
+    (session.role === 'teacher' && x.owner === session.id) ||
+    (session.role === 'student' && (x.students || []).includes(session.id))
+  );
+}
+
+function navigate(page, btn) {
+  if (!session) return;
+  if (session.role !== 'admin' && ['resources', 'assignments', 'tests', 'submissions', 'live'].includes(page)) {
+    if (!currentClassCode) {
+      toast('Open one of your classes first to access its activities.');
+      page = 'classes';
+    } else {
+      let cl = db.classes.find(x => x.code === currentClassCode);
+      if (!memberOfClass(cl)) {
+        currentClassCode = null;
+        page = 'classes';
+      }
+    }
+  }
+  currentPage = page;
+  document.querySelectorAll('.side-btn[data-page]').forEach(b => b.classList.toggle('active', b.dataset.page === page));
+  let titles = {
+    overview: 'Overview',
+    people: 'People',
+    classes: 'My Classes',
+    resources: 'Learning Resources',
+    assignments: 'Assignments',
+    tests: 'Tests & Results',
+    submissions: 'Submissions & Challenges',
+    live: 'Live Classes'
+  };
+  document.getElementById('dashTitle').textContent = titles[page] || 'Overview';
+  document.getElementById('dashSubtitle').textContent = `Signed in as ${session.name} · ${session.role}`;
+  if (currentClassCode && session.role !== 'admin' && ['resources', 'assignments', 'tests', 'submissions', 'live'].includes(page)) {
+    renderClassRoom(db.classes.find(x => x.code === currentClassCode));
+    return;
+  }
+  renderPage(page);
+}
+
+function metric(icon, n, label) {
+  return `<div class="metric"><i class="fa-solid ${icon}"></i><strong>${n}</strong><span>${label}</span></div>`;
+}
+
+function empty(icon, msg) {
+  return `<div class="empty"><i class="fa-solid ${icon}"></i>${msg}</div>`;
+}
+
+function renderPage(page) {
+  let c = document.getElementById('dashContent');
+  let r = session.role;
+  if (page === 'overview') {
+    let cards = r === 'admin'
+      ? [
+          metric('fa-user-graduate', db.students.length, 'Registered students'),
+          metric('fa-chalkboard-user', db.teachers.length, 'Teachers'),
+          metric('fa-layer-group', db.classes.length, 'Class groups'),
+          metric('fa-file-circle-check', db.tests.length, 'Tests created')
+        ]
+      : r === 'teacher'
+      ? [
+          metric('fa-user-graduate', db.students.length, 'Students in hub'),
+          metric('fa-layer-group', myClasses().length, 'My class groups'),
+          metric('fa-file-circle-check', db.tests.filter(t => myClasses().some(cl => cl.code === t.classCode)).length, 'My class tests'),
+          metric('fa-cloud-arrow-up', db.submissions.filter(s => myClasses().some(cl => cl.code === s.classCode)).length, 'Submissions')
+        ]
+      : [
+          metric('fa-layer-group', myClasses().length, 'My class groups'),
+          metric('fa-book-open', db.resources.filter(x => myClasses().some(cl => cl.code === x.classCode)).length, 'Learning resources'),
+          metric('fa-file-circle-check', db.tests.filter(x => myClasses().some(cl => cl.code === x.classCode)).length, 'Available tests'),
+          metric('fa-award', db.results.filter(x => x.studentId === session.id).length, 'My results')
+        ];
+    c.innerHTML = `<div class="dash-cards">${cards.join('')}</div><div class="grid-two"><div class="panel"><div class="panel-head"><h3>Quick actions</h3></div><div class="item-list">${quickActions()}</div></div><div class="panel"><h3>Recent activity</h3>${recentActivity()}</div></div>`;
+  } else if (page === 'people') {
+    renderPeople(c);
+  } else if (page === 'classes') {
+    renderClasses(c);
+  } else if (page === 'resources') {
+    renderResources(c);
+  } else if (page === 'assignments') {
+    renderAssignments(c);
+  } else if (page === 'tests') {
+    renderTests(c);
+  } else if (page === 'submissions') {
+    renderSubmissions(c);
+  } else if (page === 'live') {
+    renderLive(c);
+  }
+}
+
+function quickActions() {
+  let a = [];
+  if (session.role === 'admin') {
+    a.push(
+      ['fa-layer-group', 'Create a private class', "openModal('class')"],
+      ['fa-user-plus', 'Register teacher or student', "openModal('person')"],
+      ['fa-cloud-arrow-up', 'Upload learning material', "openModal('resource')"],
+      ['fa-clipboard-list', 'Upload an assignment', "openModal('assignment')"],
+      ['fa-file-circle-plus', 'Create a timed test', "openModal('test')"],
+      ['fa-video', 'Add a live class link', "openModal('live')"]
+    );
+  } else if (session.role === 'teacher') {
+    a.push(
+      ['fa-layer-group', 'Create a private class', "openModal('class')"],
+      ['fa-user-plus', 'Register a student', "openModal('person','student')"],
+      ['fa-cloud-arrow-up', 'Upload learning material', "openModal('resource')"],
+      ['fa-clipboard-list', 'Upload an assignment', "openModal('assignment')"],
+      ['fa-file-circle-plus', 'Create a timed test', "openModal('test')"],
+      ['fa-video', 'Add a live class link', "openModal('live')"]
+    );
+  } else {
+    a.push(
+      ['fa-layer-group', 'Open my classes', "navigate('classes')"],
+      ['fa-file-circle-check', 'View available tests', "navigate('tests')"],
+      ['fa-circle-question', 'Ask a tutor a question', "openModal('challenge')"]
+    );
+  }
+  return a.map(x => `<div class="list-item"><span><i class="fa-solid ${x[0]}" style="color:var(--violet);margin-right:9px"></i><strong style="display:inline">${x[1]}</strong></span><button class="btn soft small" onclick="${x[2]}">Open</button></div>`).join('');
+}
+
+function recentActivity() {
+  let allowedCodes = myClasses().map(c => c.code);
+  let visibleSubs = db.submissions.filter(x => session.role === 'admin' || allowedCodes.includes(x.classCode));
+  let visibleRes = db.resources.filter(x => session.role === 'admin' || allowedCodes.includes(x.classCode));
+  let rows = [
+    ...visibleSubs.slice(-3).reverse().map(x => `<div class="list-item"><span><strong>${esc(x.title)}</strong><small>${esc(x.studentName)} · submission</small></span><span class="badge">Submitted</span></div>`),
+    ...visibleRes.slice(-2).reverse().map(x => `<div class="list-item"><span><strong>${esc(x.title)}</strong><small>Learning resource</small></span><span class="badge">Resource</span></div>`)
+  ];
+  return rows.length ? `<div class="item-list">${rows.join('')}</div>` : empty('fa-clock', 'Your recent activity will appear here.');
+}
+
+function openClass(code) {
+  let cl = db.classes.find(x => x.code === code);
+  if (!memberOfClass(cl)) {
+    toast('This is a private class. Access is restricted to its members, teacher/creator and administrator.');
+    return;
+  }
+  currentClassCode = code;
+  renderClassRoom(cl);
+}
+
+function renderClassRoom(cl) {
+  if (!cl) {
+    renderPage('classes');
+    return;
+  }
+  let c = document.getElementById('dashContent');
+  let canManage = session.role === 'admin' || cl.owner === session.id;
+  let members = (cl.students || []).map(id => db.students.find(s => s.id === id)).filter(Boolean);
+  let resources = db.resources.filter(x => x.classCode === cl.code);
+  let assignments = (db.assignments || []).filter(x => x.classCode === cl.code);
+  let tests = db.tests.filter(x => x.classCode === cl.code);
+  let subs = db.submissions.filter(x => x.classCode === cl.code);
+  let live = db.live.filter(x => x.classCode === cl.code);
+  let results = db.results.filter(x => x.classCode === cl.code);
+
+  c.innerHTML = `
+    <div class="panel class-room-head">
+      <button class="btn soft small" onclick="currentClassCode=null;renderPage('classes')"><i class="fa-solid fa-arrow-left"></i> All my classes</button>
+      <div class="eyebrow" style="margin-top:18px">PRIVATE CLASSROOM · ${esc(cl.code)}</div>
+      <h2>${esc(cl.name)}</h2>
+      <p>${esc(cl.description || 'A private learning environment for this class.')}</p>
+      <div class="dash-cards">
+        ${metric('fa-user-graduate', members.length, 'Class members')}
+        ${metric('fa-book-open', resources.length, 'Learning resources')}
+        ${metric('fa-file-circle-check', tests.length, 'Class tests')}
+        ${metric('fa-cloud-arrow-up', subs.length, 'Submissions')}
+      </div>
+      ${canManage ? `
+        <div class="class-actions">
+          <button class="btn soft small" onclick="editClass('${cl.code}')">Edit class name/details</button>
+          <button class="btn soft small" onclick="openModal('resource')">Upload resource</button>
+          <button class="btn soft small" onclick="openModal('assignment')">Upload assignment</button>
+          <button class="btn soft small" onclick="openModal('test')">Create test</button>
+          <button class="btn soft small" onclick="openModal('live')">Add live class</button>
+          <button class="btn danger small" onclick="deleteClass('${cl.code}')">Delete class</button>
+        </div>` : ''}
+    </div>
+    <div class="grid-two">
+      <div class="panel">
+        <div class="panel-head"><h3><i class="fa-solid fa-folder-open"></i> Learning materials & past questions</h3></div>
+        ${resources.length ? resources.map(x => `<div class="list-item"><span><b>${esc(x.title)}</b><small>${esc(x.category)} · ${esc(x.fileName || 'Resource link')}</small></span>${x.data ? `<a class="btn soft small" download="${esc(x.fileName)}" href="${x.data}">Download</a>` : x.url ? `<a class="btn soft small" href="${esc(x.url)}" target="_blank" rel="noopener">Open</a>` : ''}</div>`).join('') : empty('fa-folder-open', 'No resources in this class yet.')}
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3><i class="fa-solid fa-clipboard-list"></i> Assignments</h3></div>
+        ${assignments.length ? assignments.map(x => {
+          let ext = x.fileName ? x.fileName.split('.').pop().toUpperCase() : 'LINK';
+          return `<div class="list-item"><span><b>${esc(x.title)} <span class="badge">${esc(ext)}</span></b><small>Due: ${esc(x.dueDate || 'No deadline')} · ${esc(x.fileName || 'External link')}</small></span><div style="display:flex;gap:6px">${x.data ? `<a class="btn soft small" download="${esc(x.fileName)}" href="${x.data}">Download</a>` : x.url ? `<a class="btn soft small" href="${esc(x.url)}" target="_blank" rel="noopener">Open</a>` : ''}${session.role === 'student' ? `<button class="btn primary small" onclick="openModal('submitAssignment','${x.id}')">Submit</button>` : ''}</div></div>`;
+        }).join('') : empty('fa-clipboard-list', 'No assignments in this class yet.')}
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3><i class="fa-solid fa-file-circle-check"></i> Tests & results</h3></div>
+        ${tests.length ? tests.map(t => `<div class="list-item"><span><b>${esc(t.title)}</b><small>${t.minutes} minutes · ${t.questions.length} question(s)</small></span>${session.role === 'student' ? `<button class="btn primary small" onclick="startTest('${t.id}')">Start test</button>` : `<span class="badge">${results.filter(z => z.testId === t.id).length} result(s)</span>`}</div>`).join('') : empty('fa-file-circle-check', 'No tests have been published.')}
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3><i class="fa-solid fa-cloud-arrow-up"></i> Questions & submissions</h3>${session.role === 'student' ? `<button class="btn primary small" onclick="openModal('challenge')">Ask a tutor</button>` : ''}</div>
+        ${subs.length ? subs.map(x => `<div class="list-item"><span><b>${esc(x.title)}</b><small>${esc(x.studentName)} · ${esc(x.kind)}</small>${x.note ? `<small>${esc(x.note)}</small>` : ''}</span>${x.data ? `<a class="btn soft small" href="${x.data}" download="${esc(x.fileName)}">View file</a>` : ''}</div>`).join('') : empty('fa-comments', 'No questions or submissions yet.')}
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3><i class="fa-solid fa-video"></i> Live classes</h3></div>
+        ${live.length ? live.map(x => `<div class="list-item"><span><b>${esc(x.title)}</b><small>${esc(x.date || 'Date to be announced')}</small></span><a class="btn primary small" href="${esc(x.url)}" target="_blank" rel="noopener">Join</a></div>`).join('') : empty('fa-video', 'No live sessions scheduled.')}
+      </div>
+    </div>
+    <div class="panel">
+      <div class="panel-head"><h3><i class="fa-solid fa-users"></i> Class members</h3>${canManage ? `<button class="btn soft small" onclick="addMembers('${cl.code}')">Add students</button>` : ''}</div>
+      ${members.length ? members.map(m => `<div class="list-item"><span><b>${esc(m.name)}</b><small>Student · ${esc(m.id)}</small></span>${canManage ? `<button class="btn danger small" onclick="removeFromClass('${cl.code}','${m.id}')">Remove from class</button>` : ''}</div>`).join('') : empty('fa-user-graduate', 'No students have joined this class.')}
+    </div>`;
+
+  document.getElementById('dashTitle').textContent = cl.name;
+  document.getElementById('dashSubtitle').textContent = 'Private class learning environment';
+}
+
+function renderClasses(c) {
+  let list = myClasses();
+  c.innerHTML = `<div class="panel"><div class="panel-head"><div><h3>My private classrooms</h3><p class="hint">Each class is a separate learning environment. Only its members, class creator/teacher and administrator can access its activities.</p></div>${session.role !== 'student' ? '<button class="btn primary small" onclick="openModal(\'class\')"><i class="fa-solid fa-plus"></i> Create class</button>' : ''}</div>${list.length ? `<div class="grid-two">${list.map(x => `<button class="class-card" onclick="openClass('${x.code}')"><span class="class-card-icon"><i class="fa-solid fa-people-group"></i></span><strong>${esc(x.name)}</strong><small>${(x.students || []).length} student(s) · ${esc(x.code)}</small><span>${esc(x.description || 'Open classroom')} <i class="fa-solid fa-arrow-right"></i></span></button>`).join('')}</div>` : empty('fa-layer-group', session.role === 'student' ? 'You have not been enrolled in a class yet. Contact your teacher or administrator.' : 'No classes have been created yet.')}</div>`;
+}
+
+function renderPeople(c) {
+  if (session.role === 'student') {
+    c.innerHTML = `<div class="panel"><h3>My profile</h3><p><b>Name:</b> ${esc(session.name)}<br><b>Registration ID:</b> ${esc(session.id)}<br><b>Role:</b> Student</p></div>`;
+    return;
+  }
+  let list = session.role === 'admin' ? [...db.teachers, ...db.students] : db.students;
+  c.innerHTML = `<div class="panel"><div class="panel-head"><h3>${session.role === 'admin' ? 'Teachers and students' : 'Registered students'}</h3><button class="btn primary small" onclick="openModal('person','${session.role === 'teacher' ? 'student' : 'teacher'}')">Register ${session.role === 'teacher' ? 'student' : 'user'}</button></div><div class="table-wrap"><table><thead><tr><th>Name</th><th>Registration ID</th><th>Role</th><th>Classes</th>${session.role === 'admin' ? '<th>Action</th>' : ''}</tr></thead><tbody>${list.length ? list.map(p => {
+    let groups = db.classes.filter(g => (g.students || []).includes(p.id) || g.owner === p.id).map(g => g.name).join(', ');
+    return `<tr><td>${esc(p.name)}</td><td><b>${esc(p.id)}</b></td><td><span class="badge">${p.role}</span></td><td>${esc(groups || '—')}</td>${session.role === 'admin' ? `<td><button class="btn danger small" onclick="deleteAccount('${p.id}','${p.role}')">Delete account</button></td>` : ''}</tr>`;
+  }).join('') : '<tr><td colspan="5">No registrations yet.</td></tr>'}</tbody></table></div></div>`;
+}
+
+function renderResources(c) {
+  let allowedCodes = myClasses().map(x => x.code);
+  let list = db.resources.filter(x => session.role === 'admin' || allowedCodes.includes(x.classCode));
+  c.innerHTML = `<div class="panel"><div class="panel-head"><h3>Learning materials and past questions</h3>${session.role !== 'student' ? '<button class="btn primary small" onclick="openModal(\'resource\')"><i class="fa-solid fa-upload"></i> Upload resource</button>' : ''}</div>${list.length ? `<div class="item-list">${list.map(x => {
+    let clName = db.classes.find(cl => cl.code === x.classCode)?.name || x.classCode || 'General';
+    return `<div class="list-item"><span><strong>${esc(x.title)}</strong><small>${esc(clName)} · ${esc(x.category)} · ${esc(x.fileName || 'Link/material')} · ${new Date(x.date).toLocaleDateString()}</small></span>${x.data ? `<a class="btn soft small" download="${esc(x.fileName)}" href="${x.data}">Download</a>` : x.url ? `<a class="btn soft small" target="_blank" rel="noopener" href="${esc(x.url)}">Open</a>` : '<span class="badge">No file</span>'}</div>`;
+  }).join('')}</div>` : empty('fa-folder-open', 'No learning materials have been uploaded yet.')}</div>`;
+}
+
+function renderAssignments(c) {
+  let allowedCodes = myClasses().map(x => x.code);
+  let list = (db.assignments || []).filter(x => session.role === 'admin' || allowedCodes.includes(x.classCode));
+  c.innerHTML = `<div class="panel"><div class="panel-head"><h3>Class Assignments</h3>${session.role !== 'student' ? '<button class="btn primary small" onclick="openModal(\'assignment\')"><i class="fa-solid fa-upload"></i> Upload assignment</button>' : ''}</div>${list.length ? `<div class="item-list">${list.map(x => {
+    let clName = db.classes.find(cl => cl.code === x.classCode)?.name || x.classCode || 'General';
+    let ext = x.fileName ? x.fileName.split('.').pop().toUpperCase() : 'LINK';
+    return `<div class="list-item"><span><strong>${esc(x.title)} <span class="badge">${esc(ext)}</span></strong><small>${esc(clName)} · Due: ${esc(x.dueDate || 'No deadline')} · ${esc(x.fileName || 'External link')} · Uploaded by ${esc(x.uploadedBy || 'Tutor')}</small>${x.instructions ? `<small style="display:block;margin-top:4px">${esc(x.instructions)}</small>` : ''}</span><div style="display:flex;gap:8px;flex-wrap:wrap">${x.data ? `<a class="btn soft small" download="${esc(x.fileName)}" href="${x.data}">Download</a>` : x.url ? `<a class="btn soft small" target="_blank" rel="noopener" href="${esc(x.url)}">Open</a>` : ''}${session.role === 'student' ? `<button class="btn primary small" onclick="openModal('submitAssignment','${x.id}')">Submit work</button>` : ''}</div></div>`;
+  }).join('')}</div>` : empty('fa-clipboard-list', 'No assignments have been uploaded yet.')}</div>`;
+}
+
+function renderTests(c) {
+  let allowedCodes = myClasses().map(x => x.code);
+  let list = db.tests.filter(t => session.role === 'admin' || allowedCodes.includes(t.classCode));
+  c.innerHTML = `<div class="panel"><div class="panel-head"><h3>Timed tests and assessments</h3>${session.role !== 'student' ? '<button class="btn primary small" onclick="openModal(\'test\')"><i class="fa-solid fa-plus"></i> Create test</button>' : ''}</div>${list.length ? `<div class="item-list">${list.map(t => {
+    let clName = db.classes.find(cl => cl.code === t.classCode)?.name || t.classCode || 'General';
+    return `<div class="list-item"><span><strong>${esc(t.title)}</strong><small>${esc(clName)} · ${t.questions.length} question(s) · ${t.minutes} minutes · ${esc(t.type)}</small></span>${session.role === 'student' ? `<button class="btn primary small" onclick="startTest('${t.id}')">Start test</button>` : `<span class="badge">${db.results.filter(z => z.testId === t.id).length} result(s)</span>`}</div>`;
+  }).join('')}</div>` : empty('fa-file-circle-check', 'There are no tests available yet.')}</div><div class="panel"><h3>Results</h3>${renderResultsTable()}</div>`;
+}
+
+function renderResultsTable() {
+  let allowedCodes = myClasses().map(x => x.code);
+  let rows = db.results.filter(x =>
+    session.role === 'admin' ||
+    (session.role === 'teacher' && allowedCodes.includes(x.classCode)) ||
+    x.studentId === session.id
+  );
+  return rows.length ? `<div class="table-wrap"><table><thead><tr><th>Student</th><th>Test</th><th>Score</th><th>Date</th></tr></thead><tbody>${rows.map(x => `<tr><td>${esc(x.studentName)}</td><td>${esc(x.testTitle)}</td><td>${x.score}/${x.total}</td><td>${new Date(x.date).toLocaleDateString()}</td></tr>`).join('')}</tbody></table></div>` : empty('fa-award', 'No results recorded yet.');
+}
+
+function renderSubmissions(c) {
+  let allowedCodes = myClasses().map(x => x.code);
+  let list = db.submissions.filter(x =>
+    session.role === 'admin' ||
+    (session.role === 'teacher' && allowedCodes.includes(x.classCode)) ||
+    x.studentId === session.id
+  );
+  c.innerHTML = `<div class="panel"><div class="panel-head"><h3>Question submissions and challenges</h3>${session.role === 'student' ? '<button class="btn primary small" onclick="openModal(\'challenge\')"><i class="fa-solid fa-circle-question"></i> Submit a question</button>' : ''}</div>${list.length ? `<div class="item-list">${list.map(x => `<div class="list-item"><span><strong>${esc(x.title)}</strong><small>${esc(x.studentName)} · ${esc(x.kind)} · ${new Date(x.date).toLocaleDateString()}</small>${x.note ? `<small>${esc(x.note)}</small>` : ''}</span>${x.data ? `<a class="btn soft small" download="${esc(x.fileName)}" href="${x.data}">View file</a>` : '<span class="badge">Text entry</span>'}</div>`).join('')}</div>` : empty('fa-cloud-arrow-up', 'No submissions or student challenges yet.')}</div>`;
+}
+
+function renderLive(c) {
+  let allowedCodes = myClasses().map(x => x.code);
+  let list = db.live.filter(x => session.role === 'admin' || allowedCodes.includes(x.classCode));
+  c.innerHTML = `<div class="panel"><div class="panel-head"><h3>Live and virtual classes</h3>${session.role !== 'student' ? '<button class="btn primary small" onclick="openModal(\'live\')"><i class="fa-solid fa-plus"></i> Add live class</button>' : ''}</div>${list.length ? `<div class="item-list">${list.map(x => {
+    let clName = db.classes.find(cl => cl.code === x.classCode)?.name || x.classCode || 'General';
+    return `<div class="list-item"><span><strong>${esc(x.title)}</strong><small>${esc(clName)} · ${esc(x.date || 'Date to be announced')} · ${esc(x.description || 'Online session')}</small></span><a class="btn primary small" href="${esc(x.url)}" target="_blank" rel="noopener">Join class <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>`;
+  }).join('')}</div>` : empty('fa-video', 'No virtual classes have been scheduled yet.')}</div><div class="notice">Live sessions use an external meeting link such as Google Meet or Zoom. This website does not host video calls itself.</div>`;
+}
+
+function getTargetClassCode(selectId) {
+  if (currentClassCode) return currentClassCode;
+  let el = document.getElementById(selectId);
+  return el ? el.value : '';
+}
+
+function renderClassSelector(selectId) {
+  if (currentClassCode) return '';
+  let classes = myClasses();
+  if (!classes.length) {
+    return `<div class="notice">You need to create or belong to a class before adding items.</div>`;
+  }
+  return `<div class="field"><label>Select class</label><select id="${selectId}">${classes.map(x => `<option value="${x.code}">${esc(x.name)} (${esc(x.code)})</option>`).join('')}</select></div>`;
+}
+
+function openModal(type, forcedRole) {
+  let titleMap = {
+    person: 'Register a user',
+    class: 'Create a private class',
+    resource: 'Upload learning material',
+    assignment: 'Upload assignment',
+    submitAssignment: 'Submit completed assignment',
+    test: 'Create a timed test',
+    challenge: 'Submit a question or challenge',
+    live: 'Add a live class'
+  };
+  let title = titleMap[type] || 'Action';
+  let body = '';
+
+  if (type === 'person') {
+    let roles = session.role === 'admin' ? ['teacher', 'student'] : ['student'];
+    let role = forcedRole || roles[0];
+    body = `
+      <div class="form-grid">
+        <div class="field"><label>Full name</label><input id="pName" placeholder="Surname and other names"></div>
+        <div class="field"><label>Role</label><select id="pRole" ${session.role === 'teacher' ? 'disabled' : ''}>${roles.map(x => `<option ${x === role ? 'selected' : ''}>${x}</option>`).join('')}</select></div>
+        <div class="field"><label>Class / groups (required for students)</label><select id="pClasses" multiple style="min-height:110px">${myClasses().map(x => `<option value="${x.code}" ${currentClassCode === x.code ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}</select><span class="hint">Hold Ctrl/Command to select multiple.</span></div>
+        <div class="field"><label>Contact (optional)</label><input id="pContact" placeholder="Phone or email"></div>
+      </div>
+      <div class="notice">A unique registration ID will be generated. Share it privately with the user.</div>
+      <button class="btn primary full" onclick="savePerson()">Register user</button>`;
+  } else if (type === 'class') {
+    if (!['admin', 'teacher'].includes(session.role)) return;
+    body = `
+      <div class="field"><label>Unique class name</label><input id="cName" placeholder="e.g. SHS 2 Economics - Group A"></div>
+      <div class="field"><label>Description (optional)</label><textarea id="cDesc" placeholder="Brief description of this group"></textarea></div>
+      <div class="field"><label>Enrol students (optional)</label><select id="cStudents" multiple style="min-height:110px">${db.students.map(x => `<option value="${x.id}">${esc(x.name)} (${x.id})</option>`).join('')}</select><span class="hint">Hold Ctrl (Windows) or Command (Mac) to select multiple students.</span></div>
+      <button class="btn primary full" onclick="saveClass()">Create private class</button>`;
+  } else if (type === 'resource') {
+    body = `
+      ${renderClassSelector('rClass')}
+      <div class="field"><label>Resource title</label><input id="rTitle" placeholder="e.g. Mathematics Past Questions"></div>
+      <div class="field"><label>Category</label><select id="rCategory"><option>Lesson notes</option><option>Past questions</option><option>Mock examination</option><option>Worked solutions</option><option>Other</option></select></div>
+      <div class="field"><label>Choose a file (PDF, document, image)</label><input id="rFile" type="file" accept=".pdf,.doc,.docx,.ppt,.pptx,.jpg,.jpeg,.png"></div>
+      <div class="field"><label>Or add an external resource link</label><input id="rUrl" type="url" placeholder="https://..."></div>
+      <button class="btn primary full" onclick="saveResource()">Save resource</button>`;
+  } else if (type === 'assignment') {
+    if (!['admin', 'teacher'].includes(session.role)) return;
+    body = `
+      ${renderClassSelector('aClass')}
+      <div class="field"><label>Assignment title</label><input id="aTitle" placeholder="e.g. Week 4 Calculus Problem Set"></div>
+      <div class="field"><label>Due date & time (optional)</label><input id="aDue" type="datetime-local"></div>
+      <div class="field"><label>Instructions (optional)</label><textarea id="aInstructions" placeholder="Provide submission guidelines or notes"></textarea></div>
+      <div class="field"><label>Upload assignment file (PDF, Word, PowerPoint, Excel, Text, ZIP, Image, etc.)</label><input id="aFile" type="file" accept=".pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.txt,.csv,.zip,.rar,.7z,.rtf,.odt,.ods,.odp,.jpg,.jpeg,.png"></div>
+      <div class="field"><label>Or add an external assignment link</label><input id="aUrl" type="url" placeholder="https://..."></div>
+      <button class="btn primary full" onclick="saveAssignment()">Publish assignment</button>`;
+  } else if (type === 'submitAssignment') {
+    let assign = (db.assignments || []).find(a => a.id === forcedRole);
+    if (!assign) return;
+    body = `
+      <div class="notice">Submitting work for: <b>${esc(assign.title)}</b></div>
+      <div class="field"><label>Notes / comments (optional)</label><textarea id="saNote" placeholder="Add any notes for your teacher"></textarea></div>
+      <div class="field"><label>Attach completed file (PDF, Word, Excel, PowerPoint, Text, ZIP, Image)</label><input id="saFile" type="file" accept=".pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.txt,.csv,.zip,.rar,.7z,.rtf,.odt,.ods,.odp,.jpg,.jpeg,.png"></div>
+      <button class="btn primary full" onclick="saveAssignmentSubmission('${assign.id}')">Upload submission</button>`;
+  } else if (type === 'test') {
+    body = `
+      ${renderClassSelector('tClass')}
+      <div class="field"><label>Test title</label><input id="tTitle" placeholder="e.g. Algebra Assessment"></div>
+      <div class="form-grid">
+        <div class="field"><label>Duration (minutes)</label><input id="tMinutes" type="number" min="1" max="240" value="30"></div>
+        <div class="field"><label>Question type</label><select id="tType"><option>Multiple choice</option><option>Theory</option><option>Mixed</option></select></div>
+      </div>
+      <div id="questionBuilder">
+        <div class="question">
+          <div class="field"><label>Question 1</label><textarea class="qtext" placeholder="Enter the question"></textarea></div>
+          <div class="field"><label>Options (for multiple choice; separate with | )</label><input class="qopts" placeholder="Option A | Option B | Option C | Option D"></div>
+          <div class="field"><label>Correct answer (exact option text, or marking guide for theory)</label><input class="qanswer" placeholder="Correct answer / marking guide"></div>
+          <div class="field"><label>Marks</label><input class="qmarks" type="number" value="1" min="1"></div>
+        </div>
+      </div>
+      <button class="btn soft small" type="button" onclick="addQuestion()"><i class="fa-solid fa-plus"></i> Add another question</button>
+      <p class="hint">For theory questions, teachers should review written responses and record marks manually.</p>
+      <button class="btn primary full" style="margin-top:16px" onclick="saveTest()">Publish test</button>`;
+  } else if (type === 'challenge') {
+    body = `
+      ${renderClassSelector('sClass')}
+      <div class="field"><label>Question title</label><input id="sTitle" placeholder="What topic or question do you need help with?"></div>
+      <div class="field"><label>Explain the challenge</label><textarea id="sNote" placeholder="Describe what you have tried and where you need help"></textarea></div>
+      <div class="field"><label>Attach question image or document (optional)</label><input id="sFile" type="file" accept="image/*,.pdf,.doc,.docx"></div>
+      <button class="btn primary full" onclick="saveChallenge()">Submit to tutors</button>`;
+  } else if (type === 'live') {
+    body = `
+      ${renderClassSelector('lClass')}
+      <div class="field"><label>Session title</label><input id="lTitle" placeholder="e.g. Economics revision class"></div>
+      <div class="field"><label>Meeting link</label><input id="lUrl" type="url" placeholder="https://meet.google.com/..." required></div>
+      <div class="field"><label>Date and time</label><input id="lDate" type="datetime-local"></div>
+      <div class="field"><label>Details (optional)</label><textarea id="lDesc" placeholder="Topics to be covered"></textarea></div>
+      <button class="btn primary full" onclick="saveLive()">Publish live class</button>`;
+  }
+
+  document.getElementById('modalRoot').innerHTML = `
+    <div class="modal-bg" onclick="if(event.target===this)closeModal()">
+      <div class="modal">
+        <div class="modal-head">
+          <h3>${title}</h3>
+          <button class="close" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div style="margin-top:20px">${body}</div>
+      </div>
+    </div>`;
+}
+
+function closeModal() {
+  document.getElementById('modalRoot').innerHTML = '';
+}
+
+function savePerson() {
+  let name = document.getElementById('pName').value.trim();
+  let role = document.getElementById('pRole').value;
+  let classes = [...document.getElementById('pClasses').selectedOptions].map(o => o.value);
+  if (!name) {
+    toast('Enter the full name.');
+    return;
+  }
+  if (role === 'student' && !classes.length) {
+    toast('Students must be registered in at least one class. Create a class first if none exists.');
+    return;
+  }
+  let id;
+  do {
+    id = makeId(name);
+  } while ([...db.students, ...db.teachers].some(x => x.id === id));
+
+  let p = {
+    name,
+    role,
+    id,
+    className: classes.map(code => db.classes.find(c => c.code === code)?.name).filter(Boolean).join(', '),
+    classCodes: classes,
+    contact: document.getElementById('pContact').value
+  };
+  (role === 'teacher' ? db.teachers : db.students).push(p);
+  classes.forEach(code => {
+    let cl = db.classes.find(c => c.code === code);
+    if (cl && !cl.students.includes(id)) cl.students.push(id);
+  });
+  save();
+  closeModal();
+  if (currentPage === 'people') renderPage('people');
+  showGenerated(id, name, role);
+}
+
+function showGenerated(id, name, role) {
+  document.getElementById('modalRoot').innerHTML = `
+    <div class="modal-bg">
+      <div class="modal">
+        <div class="feature-icon"><i class="fa-solid fa-circle-check"></i></div>
+        <h2 style="font-size:24px">Registration successful</h2>
+        <p>${esc(name)} has been registered as a ${role}.</p>
+        <div class="notice">
+          <b>Registration ID</b>
+          <h2 style="margin:7px 0;color:var(--blue);letter-spacing:2px">${id}</h2>
+          Give this ID to the user. It is required to enter the portal.
+        </div>
+        <button class="btn primary full" onclick="closeModal()">Done</button>
+      </div>
+    </div>`;
+}
+
+function saveClass() {
+  let name = document.getElementById('cName').value.trim();
+  if (!name) {
+    toast('Enter a class name.');
+    return;
+  }
+  if (db.classes.some(x => x.name.toLowerCase() === name.toLowerCase())) {
+    toast('That class name is already in use.');
+    return;
+  }
+  let code = 'GRP' + id4();
+  let students = [...document.getElementById('cStudents').selectedOptions].map(x => x.value);
+  db.classes.push({
+    name,
+    code,
+    description: document.getElementById('cDesc').value,
+    students,
+    owner: session.id
+  });
+  save();
+  closeModal();
+  currentClassCode = code;
+  renderClassRoom(db.classes.find(x => x.code === code));
+  toast('Private class created: ' + code);
+}
+
+function fileToData(file, cb) {
+  if (!file) {
+    cb(null);
+    return;
+  }
+  if (file.size > 1200000) {
+    toast('Please choose a file smaller than 1.2 MB for this browser-only version.');
+    return;
+  }
+  let r = new FileReader();
+  r.onload = () => cb({ data: r.result, name: file.name });
+  r.readAsDataURL(file);
+}
+
+function saveResource() {
+  let title = document.getElementById('rTitle').value.trim();
+  let file = document.getElementById('rFile').files[0];
+  let url = document.getElementById('rUrl').value.trim();
+  let classCode = getTargetClassCode('rClass');
+
+  if (!classCode) {
+    toast('Create or select a class first. Learning materials must belong to a class.');
+    return;
+  }
+  if (!title || (!file && !url)) {
+    toast('Add a title and choose a file or enter a link.');
+    return;
+  }
+  fileToData(file, f => {
+    if (file && !f) return;
+    db.resources.push({
+      title,
+      category: document.getElementById('rCategory').value,
+      classCode,
+      fileName: f?.name || '',
+      data: f?.data || '',
+      url,
+      date: new Date().toISOString()
+    });
+    save();
+    closeModal();
+    if (currentClassCode) {
+      renderClassRoom(db.classes.find(x => x.code === classCode));
+    } else {
+      renderPage(currentPage);
+    }
+    toast('Resource added to class.');
+  });
+}
+
+function saveAssignment() {
+  if (!['admin', 'teacher'].includes(session.role)) return;
+  let title = document.getElementById('aTitle').value.trim();
+  let file = document.getElementById('aFile').files[0];
+  let url = document.getElementById('aUrl').value.trim();
+  let classCode = getTargetClassCode('aClass');
+
+  if (!classCode) {
+    toast('Create or select a class first. Assignments must belong to a class.');
+    return;
+  }
+  if (!title || (!file && !url)) {
+    toast('Enter an assignment title and upload a file or provide a link.');
+    return;
+  }
+  fileToData(file, f => {
+    if (file && !f) return;
+    db.assignments = db.assignments || [];
+    db.assignments.push({
+      id: 'ASG' + Date.now(),
+      title,
+      dueDate: document.getElementById('aDue').value.replace('T', ' '),
+      instructions: document.getElementById('aInstructions').value.trim(),
+      classCode,
+      fileName: f?.name || '',
+      data: f?.data || '',
+      url,
+      uploadedBy: session.name,
+      date: new Date().toISOString()
+    });
+    save();
+    closeModal();
+    if (currentClassCode) {
+      renderClassRoom(db.classes.find(x => x.code === classCode));
+    } else {
+      renderPage(currentPage);
+    }
+    toast('Assignment uploaded.');
+  });
+}
+
+function saveAssignmentSubmission(assignId) {
+  let assign = (db.assignments || []).find(a => a.id === assignId);
+  if (!assign) return;
+  let note = document.getElementById('saNote').value.trim();
+  let file = document.getElementById('saFile').files[0];
+  if (!file && !note) {
+    toast('Attach your assignment file or enter a response.');
+    return;
+  }
+  fileToData(file, f => {
+    if (file && !f) return;
+    db.submissions.push({
+      title: 'Assignment: ' + assign.title,
+      note,
+      studentId: session.id,
+      studentName: session.name,
+      kind: 'Assignment submission',
+      classCode: assign.classCode,
+      fileName: f?.name || '',
+      data: f?.data || '',
+      date: new Date().toISOString()
+    });
+    save();
+    closeModal();
+    if (currentClassCode) {
+      renderClassRoom(db.classes.find(x => x.code === assign.classCode));
+    } else {
+      renderPage(currentPage);
+    }
+    toast('Assignment submitted.');
+  });
+}
+
+function addQuestion() {
+  let n = document.querySelectorAll('.question').length + 1;
+  let el = document.createElement('div');
+  el.className = 'question';
+  el.innerHTML = `
+    <div class="field"><label>Question ${n}</label><textarea class="qtext" placeholder="Enter the question"></textarea></div>
+    <div class="field"><label>Options (separate with | )</label><input class="qopts" placeholder="Option A | Option B | Option C | Option D"></div>
+    <div class="field"><label>Correct answer / marking guide</label><input class="qanswer" placeholder="Correct answer / marking guide"></div>
+    <div class="field"><label>Marks</label><input class="qmarks" type="number" value="1" min="1"></div>`;
+  document.getElementById('questionBuilder').appendChild(el);
+}
+
+function saveTest() {
+  let title = document.getElementById('tTitle').value.trim();
+  let classCode = getTargetClassCode('tClass');
+  let questions = [...document.querySelectorAll('.question')].map(q => ({
+    text: q.querySelector('.qtext').value.trim(),
+    options: q.querySelector('.qopts').value.split('|').map(x => x.trim()).filter(Boolean),
+    answer: q.querySelector('.qanswer').value.trim(),
+    marks: Math.max(1, Number(q.querySelector('.qmarks').value) || 1)
+  }));
+
+  if (!classCode) {
+    toast('Create or select a class first. Tests must belong to a class.');
+    return;
+  }
+  if (!title || questions.some(q => !q.text)) {
+    toast('Enter a title and complete each question.');
+    return;
+  }
+  db.tests.push({
+    id: 'T' + Date.now(),
+    title,
+    minutes: Math.max(1, Number(document.getElementById('tMinutes').value) || 30),
+    type: document.getElementById('tType').value,
+    classCode,
+    questions,
+    owner: session.id
+  });
+  save();
+  closeModal();
+  if (currentClassCode) {
+    renderClassRoom(db.classes.find(x => x.code === classCode));
+  } else {
+    renderPage(currentPage);
+  }
+  toast('Test published.');
+}
+
+function startTest(id) {
+  let t = db.tests.find(x => x.id === id);
+  if (!t) return;
+  activeTest = t;
+  let deadline = Date.now() + t.minutes * 60000;
+  let html = `
+    <div class="modal-bg">
+      <div class="modal">
+        <div class="modal-head"><h3>${esc(t.title)}</h3><span class="timer" id="testTimer">${t.minutes}:00</span></div>
+        <p class="hint">Your answers are submitted when you finish or when the timer expires.</p>
+        <form id="testForm">
+          ${t.questions.map((q, i) => `
+            <div class="question">
+              <b>${i + 1}. ${esc(q.text)}</b>
+              <div class="hint">${q.marks} mark(s)</div>
+              ${q.options.length
+                ? q.options.map(o => `<label><input type="radio" name="ans${i}" value="${esc(o)}"> ${esc(o)}</label>`).join('')
+                : `<textarea name="ans${i}" placeholder="Write your answer"></textarea>`}
+            </div>`).join('')}
+          <button class="btn primary full" type="button" onclick="submitTest(false)">Submit test</button>
+        </form>
+      </div>
+    </div>`;
+  document.getElementById('modalRoot').innerHTML = html;
+  clearInterval(testInterval);
+  testInterval = setInterval(() => {
+    let sec = Math.max(0, Math.floor((deadline - Date.now()) / 1000));
+    let el = document.getElementById('testTimer');
+    if (el) el.textContent = Math.floor(sec / 60) + ':' + String(sec % 60).padStart(2, '0');
+    if (sec <= 0) submitTest(true);
+  }, 500);
+}
+
+function submitTest(auto) {
+  if (!activeTest) return;
+  let t = activeTest;
+  let form = document.getElementById('testForm');
+  let score = 0, total = 0, answers = [];
+  t.questions.forEach((q, i) => {
+    total += q.marks;
+    let val = form.querySelector(`[name="ans${i}"]:checked`)?.value || form.querySelector(`[name="ans${i}"]`)?.value || '';
+    answers.push(val);
+    if (q.options.length && val.trim().toLowerCase() === q.answer.trim().toLowerCase()) score += q.marks;
+  });
+  let result = {
+    testId: t.id,
+    testTitle: t.title,
+    studentId: session.id,
+    studentName: session.name,
+    score,
+    total,
+    classCode: t.classCode,
+    date: new Date().toISOString(),
+    answers,
+    manualReview: t.questions.some(q => !q.options.length)
+  };
+  db.results.push(result);
+  db.submissions.push({
+    title: 'Test: ' + t.title,
+    studentId: session.id,
+    studentName: session.name,
+    classCode: t.classCode,
+    kind: 'Test submission',
+    note: result.manualReview ? 'Theory answers require teacher marking.' : 'Automatically marked',
+    date: new Date().toISOString()
+  });
+  save();
+  clearInterval(testInterval);
+  activeTest = null;
+  document.getElementById('modalRoot').innerHTML = `
+    <div class="modal-bg">
+      <div class="modal">
+        <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+        <h2 style="font-size:25px">Test submitted</h2>
+        <p>Your multiple-choice score is:</p>
+        <h2 style="color:var(--blue)">${score} / ${total}</h2>
+        ${result.manualReview ? '<div class="notice">Theory responses have been saved and require review by your teacher. The score shown does not include theory marks.</div>' : ''}
+        <button class="btn primary full" onclick="closeModal();if(currentClassCode){renderClassRoom(db.classes.find(x=>x.code===currentClassCode))}else{renderPage('tests')}">Done</button>
+      </div>
+    </div>`;
+}
+
+function saveChallenge() {
+  let title = document.getElementById('sTitle').value.trim();
+  let note = document.getElementById('sNote').value.trim();
+  let file = document.getElementById('sFile').files[0];
+  let classCode = getTargetClassCode('sClass');
+
+  if (!classCode) {
+    toast('Select or open a class first to submit a question.');
+    return;
+  }
+  if (!title || !note) {
+    toast('Enter a title and explain your question.');
+    return;
+  }
+  fileToData(file, f => {
+    if (file && !f) return;
+    db.submissions.push({
+      title,
+      note,
+      studentId: session.id,
+      studentName: session.name,
+      kind: 'Tutor question',
+      classCode,
+      fileName: f?.name || '',
+      data: f?.data || '',
+      date: new Date().toISOString()
+    });
+    save();
+    closeModal();
+    if (currentClassCode) {
+      renderClassRoom(db.classes.find(x => x.code === classCode));
+    } else {
+      renderPage(currentPage);
+    }
+    toast('Your question has been sent to tutors.');
+  });
+}
+
+function saveLive() {
+  let title = document.getElementById('lTitle').value.trim();
+  let url = document.getElementById('lUrl').value.trim();
+  let classCode = getTargetClassCode('lClass');
+
+  if (!classCode) {
+    toast('Create or select a class first. Live classes must belong to a class.');
+    return;
+  }
+  try {
+    new URL(url);
+  } catch (e) {
+    toast('Enter a valid meeting URL.');
+    return;
+  }
+  if (!title) {
+    toast('Enter a session title.');
+    return;
+  }
+  db.live.push({
+    title,
+    url,
+    date: document.getElementById('lDate').value,
+    description: document.getElementById('lDesc').value,
+    classCode,
+    owner: session.id
+  });
+  save();
+  closeModal();
+  if (currentClassCode) {
+    renderClassRoom(db.classes.find(x => x.code === classCode));
+  } else {
+    renderPage(currentPage);
+  }
+  toast('Live class link published.');
+}
+
+function deleteAccount(id, role) {
+  if (session.role !== 'admin') return;
+  let p = (role === 'teacher' ? db.teachers : db.students).find(x => x.id === id);
+  if (!p || !confirm(`Permanently delete ${p.name}'s ${role} account? This also removes their class memberships and associated submissions/results.`)) return;
+  if (role === 'teacher') {
+    db.teachers = db.teachers.filter(x => x.id !== id);
+    db.classes = db.classes.filter(x => x.owner !== id);
+  } else {
+    db.students = db.students.filter(x => x.id !== id);
+    db.classes.forEach(c => c.students = (c.students || []).filter(x => x !== id));
+  }
+  db.submissions = db.submissions.filter(x => x.studentId !== id);
+  db.results = db.results.filter(x => x.studentId !== id);
+  save();
+  renderPage('people');
+  toast('Account deleted.');
+}
+
+function removeFromClass(code, id) {
+  let cl = db.classes.find(x => x.code === code);
+  if (!cl || !(session.role === 'admin' || cl.owner === session.id)) return;
+  if (!confirm('Remove this student from the class?')) return;
+  cl.students = (cl.students || []).filter(x => x !== id);
+  save();
+  renderClassRoom(cl);
+  toast('Student removed from class.');
+}
+
+function editClass(code) {
+  let cl = db.classes.find(x => x.code === code);
+  if (!cl || !(session.role === 'admin' || cl.owner === session.id)) return;
+  let name = prompt('Enter the new class name:', cl.name);
+  if (name === null) return;
+  name = name.trim();
+  if (!name) {
+    toast('Class name cannot be empty.');
+    return;
+  }
+  if (db.classes.some(x => x.code !== code && x.name.toLowerCase() === name.toLowerCase())) {
+    toast('A class with that name already exists.');
+    return;
+  }
+  cl.name = name;
+  let desc = prompt('Edit class description:', cl.description || '');
+  if (desc !== null) cl.description = desc;
+  save();
+  renderClassRoom(cl);
+  toast('Class updated.');
+}
+
+function deleteClass(code) {
+  let cl = db.classes.find(x => x.code === code);
+  if (!cl || !(session.role === 'admin' || cl.owner === session.id)) return;
+  if (!confirm(`Delete the class "${cl.name}" and all class-specific activities?`)) return;
+  db.classes = db.classes.filter(x => x.code !== code);
+  ['resources', 'assignments', 'tests', 'submissions', 'live', 'results'].forEach(k => db[k] = db[k].filter(x => x.classCode !== code));
+  currentClassCode = null;
+  save();
+  renderPage('classes');
+  toast('Class and its activities deleted.');
+}
+
+function addMembers(code) {
+  let cl = db.classes.find(x => x.code === code);
+  if (!cl || !(session.role === 'admin' || cl.owner === session.id)) return;
+  let options = db.students.filter(s => !(cl.students || []).includes(s.id));
+  if (!options.length) {
+    toast('There are no additional registered students to add.');
+    return;
+  }
+  let chosen = prompt('Enter student registration IDs separated by commas:\n' + options.map(s => s.name + ' (' + s.id + ')').join('\n'));
+  if (!chosen) return;
+  let ids = chosen.split(',').map(x => x.trim().toLowerCase());
+  options.filter(s => ids.includes(s.id.toLowerCase())).forEach(s => cl.students.push(s.id));
+  save();
+  renderClassRoom(cl);
+  toast('Class membership updated.');
+}
+
+function toast(s) {
+  let t = document.getElementById('toast');
+  t.textContent = s;
+  t.classList.remove('hidden');
+  clearTimeout(window.toastTimer);
+  window.toastTimer = setTimeout(() => t.classList.add('hidden'), 3000);
+}
+
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
